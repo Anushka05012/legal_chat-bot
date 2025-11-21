@@ -1,0 +1,31 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+jinja2
+python-dotenv
+python-multipart
+aiofiles
+
+# LangChain Core
+langchain
+langchain-community
+langchain-openai
+langchain-core
+langchain-text-splitters
+
+# OpenAI Integration
+openai
+
+# PDF Processing
+pypdf
+
+# Vector Database
+faiss-cpu
+
+# Court Case Search
+beautifulsoup4
+requests
+
+# Optional: Web Search (if you want to add web search capability)
+# google-search-results
+# serpapi

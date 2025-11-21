@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal AI - PDF Q&A</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --body-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --main-bg: #ffffff;
+            --header-bg: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            --text-dark: #0f172a;
+            --text-light: #64748b;
+            --accent-color: #3b82f6;
+            --accent-hover: #2563eb;
+            --user-avatar-bg: #8b5cf6;
+            --bot-avatar-bg: #10b981;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            height: 100%;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+            color: var(--text-dark);
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .chat-container {
+            width: 100vw;
+            height: 100vh;
+            background-color: var(--main-bg);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        header {
+            background: var(--header-bg);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            flex-shrink: 0;
+            box-shadow: var(--shadow-md);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: white;
+        }
+
+        .logo-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .file-status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 0.4rem 0.75rem;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .pdf-list-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            max-width: 800px;
+        }
+
+        .pdf-count-badge {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 0.35rem 0.65rem;
+            border-radius: 12px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .pdf-item {
+            position: relative;
+            padding-right: 2.5rem;
+        }
+
+        .pdf-name {
+            max-width: 200px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .remove-pdf-btn {
+            position: absolute;
+            right: 0.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(239, 68, 68, 0.9);
+            border: none;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            padding: 0;
+        }
+
+        .remove-pdf-btn:hover {
+            background: rgba(220, 38, 38, 1);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .remove-pdf-btn svg {
+            fill: white;
+        }
+
+        .upload-btn {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            box-shadow: var(--shadow-sm);
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .upload-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+        }
+
+        .chat-messages {
+            flex-grow: 1;
+            padding: 2rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.75rem;
+            background: linear-gradient(to bottom, #f8fafc 0%, #ffffff 100%);
+        }
+
+        .chat-messages::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .chat-messages::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+
+        .chat-messages::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            border-radius: 10px;
+        }
+
+        .chat-messages::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        }
+
+        .message {
+            display: flex;
+            gap: 1rem;
+            max-width: 90%;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .user-message {
+            align-self: flex-end;
+            flex-direction: row-reverse;
+        }
+
+        .user-message .message-content {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            color: white;
+            padding: 1rem 1.25rem;
+            border-radius: 18px 18px 4px 18px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .bot-response {
+            align-self: flex-start;
+        }
+
+        .bot-response .message-content {
+            background: white;
+            color: var(--text-dark);
+            padding: 1rem 1.25rem;
+            border-radius: 18px 18px 18px 4px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            flex-shrink: 0;
+            font-size: 1.1rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .avatar.user-avatar { 
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+        }
+        
+        .avatar.bot-avatar { 
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+
+        .message-content {
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+        
+        .message-content p {
+            line-height: 1.6;
+            white-space: pre-wrap;
+        }
+
+        .chat-input {
+            padding: 1.25rem 1.5rem;
+            border-top: 1px solid var(--border-color);
+            flex-shrink: 0;
+            background: white;
+        }
+
+        .chat-input form {
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 16px;
+            padding: 0.5rem 0.75rem;
+            transition: all 0.3s ease;
+        }
+        
+        .chat-input form:focus-within {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+            background: white;
+        }
+
+        .chat-input input {
+            flex-grow: 1;
+            border: none;
+            background: transparent;
+            padding: 0.75rem 1rem;
+            font-size: 0.95rem;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            color: var(--text-dark);
+        }
+
+        .chat-input input::placeholder {
+            color: #9ca3af;
+        }
+
+        .chat-input button {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #2563eb 100%);
+            border: none;
+            padding: 0.65rem 0.75rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .chat-input button:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .chat-input button svg {
+            fill: white;
+        }
+
+        .case-search-section {
+            padding: 0.65rem 1rem;
+            border-top: 1px solid var(--border-color);
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            flex-shrink: 0;
+        }
+
+        .case-search-controls {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .case-search-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 0.85rem 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .case-search-input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .court-select {
+            padding: 0.85rem 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-family: 'Poppins', sans-serif;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .court-select:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .search-btn, .precedent-btn, .compare-btn {
+            padding: 0.5rem 0.9rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.8rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .search-btn {
+            background: linear-gradient(135deg, var(--accent-color) 0%, #2563eb 100%);
+            color: white;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .precedent-btn {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: white;
+        }
+
+        .precedent-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .compare-btn {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+        }
+
+        .compare-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .search-btn:disabled, .precedent-btn:disabled, .compare-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .case-result {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1.25rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--accent-color);
+            transition: all 0.3s ease;
+        }
+
+        .case-result:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-2px);
+        }
+
+        .case-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+            line-height: 1.5;
+        }
+
+        .case-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+            padding: 0.75rem;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+            border-radius: 8px;
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .case-excerpt {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-top: 0.75rem;
+        }
+
+        .case-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .case-link:hover {
+            color: #2563eb;
+            gap: 0.75rem;
+        }
+
+        /* Comparison Table Styles */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table tr:hover {
+            background: #f9fafb;
+        }
+
+        .comparison-table strong {
+            color: var(--accent-color);
+        }
+
+        /* Markdown formatting styles */
+        .bot-markdown-content h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 1.5rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .bot-markdown-content h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin: 1.25rem 0 0.75rem 0;
+        }
+
+        .bot-markdown-content h3 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #374151;
+            margin: 1rem 0 0.5rem 0;
+        }
+
+        .bot-markdown-content strong {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .bot-markdown-content ol, .bot-markdown-content ul {
+            margin: 0.75rem 0;
+            padding-left: 1.5rem;
+        }
+
+        .bot-markdown-content li {
+            margin: 0.5rem 0;
+            line-height: 1.6;
+        }
+
+        .bot-markdown-content em {
+            font-style: italic;
+            color: #6b7280;
+        }
+
+        /* Disclaimer banner styles */
+        .disclaimer-banner {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            border: 2px solid #fca5a5;
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin: 1rem 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            box-shadow: 0 2px 8px rgba(239, 68, 68, 0.1);
+        }
+
+        .disclaimer-banner .disclaimer-icon {
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .disclaimer-banner .disclaimer-text {
+            color: #991b1b;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        .disclaimer-banner .disclaimer-text strong {
+            color: #7f1d1d;
+            font-weight: 600;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="chat-container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">ai</span>
+                <span>LAW ai</span>
+            </div>
+            <div class="header-controls">
+                {% if pdfs %}
+                    <div class="pdf-list-container">
+                        <div class="pdf-count-badge">{{ pdfs|length }}/{{ max_pdfs }} PDFs</div>
+                        {% for pdf in pdfs %}
+                        <div class="file-status pdf-item" data-index="{{ loop.index0 }}">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2zM9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5v2z"/></svg>
+                            <span class="pdf-name">{{ pdf.filename }}</span>
+                            {% if pdfs|length > 1 %}
+                            <button class="remove-pdf-btn" data-index="{{ loop.index0 }}" title="Remove this PDF">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854Z"/></svg>
+                            </button>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+                
+                <form id="upload-form" action="/upload" method="post" enctype="multipart/form-data">
+                    <input type="file" name="pdf_file" id="pdf-input" style="display: none;" accept=".pdf">
+                    <button type="button" id="upload-button" class="upload-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2Z"/></svg>
+                        <span id="upload-btn-text">{% if pdfs and pdfs|length < max_pdfs %}Add PDF ({{ pdfs|length }}/{{ max_pdfs }}){% else %}Upload PDF{% endif %}</span>
+                    </button>
+                </form>
+            </div>
+        </header>
+
+        <!-- Legal Disclaimer Banner -->
+        <div class="disclaimer-banner">
+            <div class="disclaimer-icon">⚠️</div>
+            <div class="disclaimer-text">
+                <strong>Disclaimer:</strong> I am an AI assistant and not a lawyer. This information is for educational purposes only and does not constitute legal advice. I may make mistakes. You must consult with a qualified legal professional for advice on your specific situation.
+            </div>
+        </div>
+
+        <main class="chat-messages" id="chat-messages">
+            {% if not conversation %}
+            <div class="message bot-response">
+                <div class="avatar bot-avatar">ai</div>
+                <div class="message-content">
+                    <p>Hello! Upload a PDF to start asking questions.</p>
+                </div>
+            </div>
+            {% endif %}
+
+            {% for message in conversation %}
+                <div class="message user-message">
+                    <div class="avatar user-avatar">S</div>
+                    <div class="message-content">
+                        <p>{{ message.user }}</p>
+                    </div>
+                </div>
+                <div class="message bot-response">
+                    <div class="avatar bot-avatar">ai</div>
+                    <div class="message-content bot-markdown-content">
+                        <div>{{ message.bot | safe }}</div>
+                    </div>
+                </div>
+            {% endfor %}
+        </main>
+        
+        {% if chat_id %}
+        <div class="case-search-section">
+            <div class="case-search-controls">
+                <button id="find-precedents-btn" class="precedent-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2l-2.218-.887zm3.564 1.426L5.596 5 8 5.961 14.154 3.5l-2.404-.961zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923l6.5 2.6zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464L7.443.184z"/></svg>
+                    Find Precedents
+                </button>
+                <button id="compare-precedents-btn" class="precedent-btn" style="background-color: #dc2626;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/><path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286zm1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94z"/></svg>
+                    Compare with Precedents
+                </button>
+            </div>
+        </div>
+        {% endif %}
+        
+        <div class="chat-input">
+            {% if chat_id %}
+                <form action="/ask/{{ chat_id }}" method="post" id="message-form">
+                    <input type="text" name="question" placeholder="Send a message…" autocomplete="off" required>
+                    <button type="submit">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-send" style="color: var(--accent-color);"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </form>
+            {% else %}
+                 <form>
+                    <input type="text" placeholder="Upload a PDF to activate chat" disabled>
+                 </form>
+            {% endif %}
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const uploadButton = document.getElementById('upload-button');
+            const pdfInput = document.getElementById('pdf-input');
+            const uploadForm = document.getElementById('upload-form');
+            const findPrecedentsBtn = document.getElementById('find-precedents-btn');
+            const comparePrecedentsBtn = document.getElementById('compare-precedents-btn');
+            const chatMessages = document.getElementById('chat-messages');
+
+            // Initially disable Compare button until precedents are found
+            if (comparePrecedentsBtn) {
+                comparePrecedentsBtn.disabled = true;
+                comparePrecedentsBtn.style.opacity = '0.5';
+                comparePrecedentsBtn.style.cursor = 'not-allowed';
+            }
+
+            // Convert existing bot messages from Markdown to HTML
+            document.querySelectorAll('.bot-markdown-content div').forEach(div => {
+                const markdownText = div.textContent;
+                div.innerHTML = convertMarkdownToHtml(markdownText);
+            });
+
+            if (uploadButton) {
+                uploadButton.addEventListener('click', () => {
+                    pdfInput.click();
+                });
+            }
+
+            if (pdfInput) {
+                pdfInput.addEventListener('change', async () => {
+                    if (pdfInput.files.length > 0) {
+                        const chatId = '{{ chat_id if chat_id else "" }}';
+                        const buttonText = uploadButton.querySelector('span');
+                        
+                        // Check if this is additional upload or first upload
+                        if (chatId && chatId !== 'None' && chatId !== '') {
+                            // Additional PDF upload
+                            uploadButton.disabled = true;
+                            if(buttonText) {
+                                buttonText.textContent = 'Uploading...';
+                            }
+                            
+                            const formData = new FormData();
+                            formData.append('pdf_file', pdfInput.files[0]);
+                            
+                            try {
+                                const response = await fetch(`/upload-additional/${chatId}`, {
+                                    method: 'POST',
+                                    body: formData
+                                });
+                                
+                                const data = await response.json();
+                                
+                                if (data.success) {
+                                    // Reload page to show new PDF
+                                    window.location.reload();
+                                } else {
+                                    alert(data.error || 'Failed to upload PDF');
+                                    uploadButton.disabled = false;
+                                    if(buttonText) {
+                                        buttonText.textContent = `Add PDF (${data.total_pdfs || 0}/{{ max_pdfs }})`;
+                                    }
+                                }
+                            } catch (error) {
+                                alert('Error uploading PDF: ' + error.message);
+                                uploadButton.disabled = false;
+                                if(buttonText) {
+                                    buttonText.textContent = 'Add PDF';
+                                }
+                            }
+                            
+                            pdfInput.value = '';
+                        } else {
+                            // First PDF upload - use form submission
+                            if(buttonText) {
+                                buttonText.textContent = 'Uploading...';
+                            }
+                            uploadButton.disabled = true;
+                            uploadForm.submit();
+                        }
+                    }
+                });
+            }
+
+            // Remove PDF functionality
+            document.querySelectorAll('.remove-pdf-btn').forEach(btn => {
+                btn.addEventListener('click', async (e) => {
+                    e.stopPropagation();
+                    const index = parseInt(btn.dataset.index);
+                    const chatId = '{{ chat_id }}';
+                    
+                    if (!confirm('Remove this PDF? This will clear your precedent cache.')) {
+                        return;
+                    }
+                    
+                    try {
+                        const response = await fetch(`/remove-pdf/${chatId}/${index}`, {
+                            method: 'DELETE'
+                        });
+                        
+                        const data = await response.json();
+                        
+                        if (data.success) {
+                            window.location.reload();
+                        } else {
+                            alert(data.error || 'Failed to remove PDF');
+                        }
+                    } catch (error) {
+                        alert('Error removing PDF: ' + error.message);
+                    }
+                });
+            });
+
+            // Find precedents functionality
+            if (findPrecedentsBtn) {
+                findPrecedentsBtn.addEventListener('click', async () => {
+                    await findPrecedentsAction(false);
+                });
+            }
+
+            // Compare with precedents functionality
+            if (comparePrecedentsBtn) {
+                comparePrecedentsBtn.addEventListener('click', async () => {
+                    await findPrecedentsAction(true);
+                });
+            }
+
+            async function findPrecedentsAction(compare = false) {
+                const btn = compare ? comparePrecedentsBtn : findPrecedentsBtn;
+                btn.disabled = true;
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 3.5a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4a.5.5 0 0 1 .5-.5z"/></svg> ' + (compare ? 'Comparing...' : 'Finding...');
+
+                try {
+                    const chatId = '{{ chat_id }}';
+                    console.log('Finding precedents for chat:', chatId, 'compare:', compare);
+                    
+                    const formData = new FormData();
+                    formData.append('compare', compare);
+
+                    const response = await fetch(`/find-precedents/${chatId}`, {
+                        method: 'POST',
+                        body: formData
+                    });
+
+                    console.log('Response status:', response.status);
+                    
+                    if (!response.ok) {
+                        const errorText = await response.text();
+                        console.error('Error response:', errorText);
+                        throw new Error(`Server returned ${response.status}: ${errorText}`);
+                    }
+
+                    const data = await response.json();
+                    console.log('Response data:', data);
+
+                    if (data.success) {
+                        addMessage('user', compare ? 'Compare my case with similar precedent cases' : 'Find similar precedent cases');
+                        
+                        // Enable Compare button after successful Find
+                        if (!compare && data.has_precedents && comparePrecedentsBtn) {
+                            comparePrecedentsBtn.disabled = false;
+                            comparePrecedentsBtn.style.opacity = '1';
+                            comparePrecedentsBtn.style.cursor = 'pointer';
+                            console.log('✓ Compare button enabled - precedents cached');
+                        }
+                        
+                        if (data.cases && data.cases.length > 0) {
+                            let casesHtml = '';
+                            
+                            if (compare && data.formatted) {
+                                // Convert markdown table to HTML table and format comparison
+                                casesHtml = convertMarkdownToHtml(data.formatted);
+                            } else {
+                                // Show case list
+                                casesHtml = '<strong>Top 5 Recent Precedent Cases:</strong><br><br>';
+                                data.cases.forEach((case_, index) => {
+                                    casesHtml += `<div class="case-result">`;
+                                    casesHtml += `<div class="case-title">${index + 1}. ${case_.title}</div>`;
+                                    casesHtml += `<div class="case-meta">Court: ${case_.court} | ${case_.citation}</div>`;
+                                    casesHtml += `<div class="case-excerpt">${case_.excerpt}</div>`;
+                                    if (case_.link) {
+                                        casesHtml += `<a href="${case_.link}" target="_blank" class="case-link">View Full Case →</a>`;
+                                    }
+                                    casesHtml += `</div>`;
+                                });
+                            }
+                            addMessage('bot', casesHtml);
+                        } else {
+                            addMessage('bot', 'No similar precedent cases found.');
+                        }
+                    } else {
+                        console.error('Success=false:', data.message);
+                        addMessage('bot', data.message || 'Error finding precedents');
+                    }
+                } catch (error) {
+                    console.error('Error in findPrecedentsAction:', error);
+                    addMessage('bot', 'Error: ' + error.message);
+                } finally {
+                    btn.disabled = false;
+                    btn.innerHTML = originalHTML;
+                }
+            }
+
+            function convertMarkdownToHtml(markdown) {
+                let html = markdown;
+                
+                // Convert markdown tables to HTML tables
+                const tableRegex = /\|(.+)\|\n\|[\s\-:|]+\|\n((?:\|.+\|\n?)+)/g;
+                html = html.replace(tableRegex, (match, header, rows) => {
+                    const headers = header.split('|').map(h => h.trim()).filter(h => h);
+                    const rowData = rows.trim().split('\n').map(row => 
+                        row.split('|').map(cell => cell.trim()).filter(cell => cell)
+                    );
+                    
+                    let tableHtml = '<table class="comparison-table"><thead><tr>';
+                    headers.forEach(h => {
+                        tableHtml += `<th>${h}</th>`;
+                    });
+                    tableHtml += '</tr></thead><tbody>';
+                    
+                    rowData.forEach(row => {
+                        tableHtml += '<tr>';
+                        row.forEach(cell => {
+                            tableHtml += `<td>${cell}</td>`;
+                        });
+                        tableHtml += '</tr>';
+                    });
+                    
+                    tableHtml += '</tbody></table>';
+                    return tableHtml;
+                });
+                
+                // Convert headings (# ## ###)
+                html = html.replace(/^### (.*$)/gim, '<h3>$1</h3>');
+                html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
+                html = html.replace(/^# (.*$)/gim, '<h1>$1</h1>');
+                
+                // Convert bold text (**text** or __text__)
+                html = html.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+                html = html.replace(/__(.*?)__/g, '<strong>$1</strong>');
+                
+                // Convert italic (*text* or _text_)
+                html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
+                html = html.replace(/_(.*?)_/g, '<em>$1</em>');
+                
+                // Convert numbered lists (1. 2. 3.)
+                html = html.replace(/^\d+\.\s+(.*)$/gim, '<li>$1</li>');
+                html = html.replace(/(<li>.*<\/li>)/s, '<ol>$1</ol>');
+                
+                // Convert bullet points (- or *)
+                html = html.replace(/^[\-\*]\s+(.*)$/gim, '<li>$1</li>');
+                
+                // Convert line breaks
+                html = html.replace(/\n\n/g, '<br><br>');
+                html = html.replace(/\n/g, '<br>');
+                
+                return html;
+            }
+
+            function addMessage(type, content) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${type === 'user' ? 'user-message' : 'bot-response'}`;
+                
+                const avatarDiv = document.createElement('div');
+                avatarDiv.className = `avatar ${type === 'user' ? 'user-avatar' : 'bot-avatar'}`;
+                avatarDiv.textContent = type === 'user' ? 'S' : 'ai';
+                
+                const contentDiv = document.createElement('div');
+                contentDiv.className = 'message-content';
+                contentDiv.innerHTML = `<p>${content}</p>`;
+                
+                messageDiv.appendChild(avatarDiv);
+                messageDiv.appendChild(contentDiv);
+                chatMessages.appendChild(messageDiv);
+                
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            if (chatMessages) {
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+        });
+    </script>
+</body>
+</html>
