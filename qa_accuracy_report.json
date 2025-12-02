@@ -1,0 +1,452 @@
+{
+  "test_date": "2025-11-29T10:38:09.124355",
+  "summary": {
+    "pdfs_tested": 3,
+    "total_questions": 27,
+    "successful_answers": 3,
+    "overall_accuracy": 11.11
+  },
+  "detailed_results": [
+    {
+      "pdf_name": "e01a9c6c-d81f-4680-9b43-6a83f9c6934f.pdf",
+      "categories": {
+        "Factual Extraction": [
+          {
+            "question": "Who are the main parties mentioned in the document?",
+            "answer": "The main parties mentioned in the document are Arjun Desai, the resident of 22B Maple Court, and Meera Joshi, the neighbor from 24 Maple Court.",
+            "evaluation": {
+              "confidence": 12.5,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "parties"
+              ],
+              "match_count": 1,
+              "total_keywords": 8,
+              "word_count": 25,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "What is the main legal issue or complaint?",
+            "answer": "The main legal issue or complaint revolves around the incident where Ms. Meera Joshi's actions of burning dry leaves near the property boundary resulted in a fire that caused damage to Mr. Arjun Desai's property, specifically a section of his wooden fence. Ms. Joshi's admission that the fire started due to embers blowing over from her side suggests potential liability for the damages incurred, which include the burnt fence, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall. The estimated repair cost of the burnt section of the fence is ₹12,000.",
+            "evaluation": {
+              "confidence": 40.0,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "issue",
+                "complaint"
+              ],
+              "match_count": 2,
+              "total_keywords": 5,
+              "word_count": 95,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Which court or legal authority is involved?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 5,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Legal Analysis": [
+          {
+            "question": "What legal sections or laws are mentioned in the document?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 6,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What are the key legal arguments presented?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 4,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Quantitative Information": [
+          {
+            "question": "Are there any monetary amounts, damages, or compensation mentioned?",
+            "answer": "Yes, there is a monetary amount mentioned regarding damages. The estimated repair cost for the burnt section of the wooden fence is ₹12,000. Additionally, the damages include scorch marks on outdoor furniture and minor smoke damage to the exterior wall, but no specific monetary amounts are provided for those damages.",
+            "evaluation": {
+              "confidence": 42.86,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "amount",
+                "₹",
+                "damages"
+              ],
+              "match_count": 3,
+              "total_keywords": 7,
+              "word_count": 50,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Are there any dates, deadlines, or time periods mentioned?",
+            "answer": "The document mentions the date of the incident as September 3, 2025. It also specifies the time when Mr. Arjun Desai noticed smoke in his backyard as being around 3:00 PM, and the photos of the burnt fence were taken at 3:15 PM. No other dates, deadlines, or time periods are mentioned in the document.",
+            "evaluation": {
+              "confidence": 50.0,
+              "status": "GOOD",
+              "matched_keywords": [
+                "date",
+                "period",
+                "deadline"
+              ],
+              "match_count": 3,
+              "total_keywords": 6,
+              "word_count": 55,
+              "is_not_available": false
+            }
+          }
+        ],
+        "Document Understanding": [
+          {
+            "question": "What type of legal document is this?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 8,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What is the overall purpose or objective of this document?",
+            "answer": "The overall purpose of this document is to provide a detailed incident report regarding a fire that occurred on September 3, 2025, at 22B Maple Court. The report outlines the events leading to the fire, the parties involved, the damages incurred, and the evidence collected, including photographs and witness statements. It aims to document the circumstances of the incident for potential legal or insurance purposes, as indicated by the assessment of damages and the identification of the responsible party.",
+            "evaluation": {
+              "confidence": 16.67,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "purpose"
+              ],
+              "match_count": 1,
+              "total_keywords": 6,
+              "word_count": 79,
+              "is_not_available": false
+            }
+          }
+        ]
+      },
+      "overall_score": 11.11111111111111,
+      "total_questions": 9,
+      "successful_answers": 1
+    },
+    {
+      "pdf_name": "94b11e79-e68e-4a99-ad83-dd95ac759a77.pdf",
+      "categories": {
+        "Factual Extraction": [
+          {
+            "question": "Who are the main parties mentioned in the document?",
+            "answer": "The main parties mentioned in the document are Arjun Desai, the resident of 22B Maple Court, and Meera Joshi, the neighbor from 24 Maple Court.",
+            "evaluation": {
+              "confidence": 12.5,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "parties"
+              ],
+              "match_count": 1,
+              "total_keywords": 8,
+              "word_count": 25,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "What is the main legal issue or complaint?",
+            "answer": "The main legal issue or complaint in the incident report pertains to the damage caused to Mr. Arjun Desai's property, specifically the burnt section of his wooden fence and associated damages, which were a result of Ms. Meera Joshi's actions in burning dry leaves near the property boundary. Ms. Joshi's admission that her leaf burning caused the embers to ignite Mr. Desai's fence suggests potential liability for damages incurred, estimated at ₹12,000 for the fence repair, in addition to scorch marks on outdoor furniture and minor smoke damage to the exterior wall.",
+            "evaluation": {
+              "confidence": 40.0,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "issue",
+                "complaint"
+              ],
+              "match_count": 2,
+              "total_keywords": 5,
+              "word_count": 92,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Which court or legal authority is involved?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 5,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Legal Analysis": [
+          {
+            "question": "What legal sections or laws are mentioned in the document?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 6,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What are the key legal arguments presented?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 4,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Quantitative Information": [
+          {
+            "question": "Are there any monetary amounts, damages, or compensation mentioned?",
+            "answer": "Yes, there are monetary amounts and damages mentioned in the document. The damages include a burnt section of the wooden fence, with a repair estimated at ₹12,000. Additionally, there are scorch marks on outdoor furniture and minor smoke damage to the exterior wall, but no specific monetary amounts are associated with those damages.",
+            "evaluation": {
+              "confidence": 42.86,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "amount",
+                "₹",
+                "damages"
+              ],
+              "match_count": 3,
+              "total_keywords": 7,
+              "word_count": 53,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Are there any dates, deadlines, or time periods mentioned?",
+            "answer": "The document mentions the date of the incident as September 3, 2025, and states that the events occurred around 3:00 PM, with photos of the burnt fence taken at 3:15 PM. No other specific deadlines or time periods are mentioned.",
+            "evaluation": {
+              "confidence": 50.0,
+              "status": "GOOD",
+              "matched_keywords": [
+                "date",
+                "period",
+                "deadline"
+              ],
+              "match_count": 3,
+              "total_keywords": 6,
+              "word_count": 40,
+              "is_not_available": false
+            }
+          }
+        ],
+        "Document Understanding": [
+          {
+            "question": "What type of legal document is this?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 8,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What is the overall purpose or objective of this document?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 6,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ]
+      },
+      "overall_score": 11.11111111111111,
+      "total_questions": 9,
+      "successful_answers": 1
+    },
+    {
+      "pdf_name": "28a2d077-4b2a-49b0-9a7a-867bb3d563cb.pdf",
+      "categories": {
+        "Factual Extraction": [
+          {
+            "question": "Who are the main parties mentioned in the document?",
+            "answer": "The main parties mentioned in the document are Priya Sharma, the resident of 45A Oakwood Drive, and Rohan Gupta, the neighbor from 47 Oakwood Drive.",
+            "evaluation": {
+              "confidence": 12.5,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "parties"
+              ],
+              "match_count": 1,
+              "total_keywords": 8,
+              "word_count": 25,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "What is the main legal issue or complaint?",
+            "answer": "The main legal issue or complaint is that Rohan Gupta unlawfully entered Priya Sharma's property and took her gardening shears without permission, subsequently using them to cut and destroy approximately 12 prize-winning roses from her rose bush. This act constitutes trespass and theft, leading to damages, including the damaged gardening shears and the loss of the valued roses, amounting to around ₹3,000.",
+            "evaluation": {
+              "confidence": 40.0,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "issue",
+                "complaint"
+              ],
+              "match_count": 2,
+              "total_keywords": 5,
+              "word_count": 62,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Which court or legal authority is involved?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 5,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Legal Analysis": [
+          {
+            "question": "What legal sections or laws are mentioned in the document?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 6,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What are the key legal arguments presented?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 4,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          }
+        ],
+        "Quantitative Information": [
+          {
+            "question": "Are there any monetary amounts, damages, or compensation mentioned?",
+            "answer": "Yes, there are monetary amounts and damages mentioned. One set of gardening shears is noted as damaged, and approximately 12 prize-winning roses are valued at around ₹3,000, which were destroyed.",
+            "evaluation": {
+              "confidence": 57.14,
+              "status": "GOOD",
+              "matched_keywords": [
+                "amount",
+                "₹",
+                "rs",
+                "damages"
+              ],
+              "match_count": 4,
+              "total_keywords": 7,
+              "word_count": 30,
+              "is_not_available": false
+            }
+          },
+          {
+            "question": "Are there any dates, deadlines, or time periods mentioned?",
+            "answer": "Yes, the document mentions the date of the incident as October 28, 2025. It specifies the time of the events as occurring at approximately 7:30 PM, with digital photographs of the damaged shears and cut rose bushes taken at 7:45 PM on the same date.",
+            "evaluation": {
+              "confidence": 16.67,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "date"
+              ],
+              "match_count": 1,
+              "total_keywords": 6,
+              "word_count": 45,
+              "is_not_available": false
+            }
+          }
+        ],
+        "Document Understanding": [
+          {
+            "question": "What type of legal document is this?",
+            "answer": "The information is not available in the document.",
+            "evaluation": {
+              "confidence": 0.0,
+              "status": "NO_INFO",
+              "matched_keywords": [],
+              "match_count": 0,
+              "total_keywords": 8,
+              "word_count": 8,
+              "is_not_available": true
+            }
+          },
+          {
+            "question": "What is the overall purpose or objective of this document?",
+            "answer": "The overall purpose or objective of this document is to provide a detailed account of an incident involving trespassing and theft that occurred on October 28, 2025, at the residence of Priya Sharma. The report outlines the events that transpired, identifies the parties involved, describes the damages incurred (including the damaged gardening shears and the destroyed roses), and indicates that evidence, such as digital photographs, has been collected to support the claims made by the reporting party.",
+            "evaluation": {
+              "confidence": 16.67,
+              "status": "PARTIAL",
+              "matched_keywords": [
+                "purpose"
+              ],
+              "match_count": 1,
+              "total_keywords": 6,
+              "word_count": 77,
+              "is_not_available": false
+            }
+          }
+        ]
+      },
+      "overall_score": 11.11111111111111,
+      "total_questions": 9,
+      "successful_answers": 1
+    }
+  ]
+}

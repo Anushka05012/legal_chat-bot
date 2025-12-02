@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-11-29T10:25:24.330363",
+  "chat_id": "c6c19745-e03f-44f1-baac-aeb6485a1975",
+  "metrics": {
+    "qa_accuracy": {
+      "error": "No module named 'langchain.chains'"
+    },
+    "retrieval_quality": {
+      "score": 0.0,
+      "precision": 0.0,
+      "target": 80,
+      "status": "NEEDS IMPROVEMENT"
+    },
+    "precedent_discovery": {
+      "error": "'avg_precision'"
+    },
+    "performance": {
+      "qa_response_time": 0.005750576655069987,
+      "precedent_search_time": 0.007647116978963216,
+      "cache_optimization_gain": 31.661868783970565,
+      "targets": {
+        "qa_time": 3.0,
+        "search_time": 10.0,
+        "optimization": 35
+      },
+      "status": "NEEDS IMPROVEMENT"
+    }
+  },
+  "benchmark_comparison": {}
+}

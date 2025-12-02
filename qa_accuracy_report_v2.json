@@ -1,0 +1,789 @@
+{
+  "test_date": "2025-11-29T10:41:53.481165",
+  "summary": {
+    "pdfs_tested": 5,
+    "total_questions": 42,
+    "overall_accuracy": 81.89,
+    "excellent_count": 27,
+    "good_count": 15,
+    "fair_count": 0,
+    "poor_count": 0
+  },
+  "detailed_results": [
+    {
+      "pdf_name": "44e7f03a-e977-4a00-9f10-2e0523a8713e.pdf",
+      "questions": [
+        {
+          "question": "What are the names of the people mentioned in this document?",
+          "answer": "The names of the people mentioned in the document are Arjun Desai and Meera Joshi.",
+          "evaluation": {
+            "overall_score": 84.33,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 15,
+            "facts_verified": "3/3",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main event or incident described?",
+          "answer": "The main event described is a fire that occurred on September 3, 2025, at 22B Maple Court, where a section of Arjun Desai's wooden fence caught fire due to embers blown over from dry leaves that Meera Joshi was burning in her yard.",
+          "evaluation": {
+            "overall_score": 92.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 60.0
+            },
+            "word_count": 43,
+            "facts_verified": "8/8",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any specific dates mentioned? What are they?",
+          "answer": "The specific date mentioned is September 3, 2025, which is the date of the incident.",
+          "evaluation": {
+            "overall_score": 77.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 15,
+            "facts_verified": "4/4",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 33%"
+          }
+        },
+        {
+          "question": "Are there any monetary amounts mentioned? What are they?",
+          "answer": "Yes, there is a monetary amount mentioned. The repair cost for the burnt section of the wooden fence is estimated at ₹12,000.",
+          "evaluation": {
+            "overall_score": 64.33,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 66.66666666666666,
+              "relevance": 50.0
+            },
+            "word_count": 22,
+            "facts_verified": "2/3",
+            "reasoning": "Completeness: 70%, Accuracy: 67%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What is the main purpose of this document?",
+          "answer": null,
+          "evaluation": {
+            "error": "'facts_verified'"
+          }
+        },
+        {
+          "question": "Describe the key facts presented in this document.",
+          "answer": "The key facts presented in the document are as follows:\n\n1. **Incident Details**: The incident occurred on September 3, 2025, at 22B Maple Court, reported by Arjun Desai.\n\n2. **Parties Involved**: \n   - Arjun Desai (Resident, 22B Maple Court)\n   - Meera Joshi (Neighbor, 24 Maple Court)\n\n3. **Summary of Events**: \n   - Around 3:00 PM, Arjun Desai noticed smoke from his backyard and discovered a section of his wooden fence on fire.\n   - Meera Joshi was observed trying to extinguish the flames with water. \n   - She admitted to burning dry leaves near the property boundary, and a gust of wind caused embers to ignite Desai's fence.\n\n4. **Damages**: \n   - A burnt section of the wooden fence (approximately 2.5 meters) requiring repairs estimated at ₹12,000.\n   - Scorch marks on outdoor furniture.\n   - Minor smoke damage to the exterior wall.\n\n5. **Evidence**: \n   - Photos of the burnt fence taken at 3:15 PM.\n   - Video recording from home CCTV showing the spread of embers.\n   - A statement from a neighbor who witnessed the leaf burning.",
+          "evaluation": {
+            "overall_score": 90.44,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 96.875,
+              "relevance": 60.0
+            },
+            "word_count": 170,
+            "facts_verified": "31/32",
+            "reasoning": "Completeness: 100%, Accuracy: 97%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any locations or addresses mentioned?",
+          "answer": "Yes, the locations mentioned are 22B Maple Court, which is the residence of Arjun Desai, and 24 Maple Court, which is the residence of Meera Joshi, the neighbor involved in the incident.",
+          "evaluation": {
+            "overall_score": 81.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 83.33333333333334,
+              "relevance": 50.0
+            },
+            "word_count": 32,
+            "facts_verified": "5/6",
+            "reasoning": "Completeness: 100%, Accuracy: 83%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What actions or events are described in detail?",
+          "answer": "The actions or events described in detail include: \n\n1. **Observation of Smoke**: On the afternoon of September 3, 2025, around 3:00 PM, Arjun Desai noticed smoke coming from his backyard.\n   \n2. **Discovery of Fire**: Upon inspection, he found that a section of his wooden fence had caught fire.\n\n3. **Neighbor’s Attempt to Extinguish Flames**: Mr. Desai saw his neighbor, Meera Joshi, attempting to extinguish the flames using a bucket of water.\n\n4. **Admission of Leaf Burning**: Ms. Joshi admitted to burning dry leaves near the property boundary on her side, which led to the incident.\n\n5. **Wind's Role in Fire Spread**: A strong gust of wind caused some embers from the leaf burning to blow over to Mr. Desai’s yard, igniting the fence.\n\nThese events culminated in damages to the property, including a burnt section of the wooden fence, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall.",
+          "evaluation": {
+            "overall_score": 84.71,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 77.41935483870968,
+              "relevance": 80.0
+            },
+            "word_count": 152,
+            "facts_verified": "24/31",
+            "reasoning": "Completeness: 100%, Accuracy: 77%, Relevance: 80%"
+          }
+        },
+        {
+          "question": "Summarize the document in 2-3 sentences.",
+          "answer": "On September 3, 2025, Arjun Desai reported a fire incident at his residence, 22B Maple Court, after noticing smoke and discovering a section of his wooden fence ablaze. The fire was caused by embers from dry leaves being burned by his neighbor, Meera Joshi, at 24 Maple Court, which were carried over by a gust of wind. The damages included a burnt fence requiring repairs estimated at ₹12,000, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall.",
+          "evaluation": {
+            "overall_score": 70.0,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 80.0,
+              "relevance": 0.0
+            },
+            "word_count": 81,
+            "facts_verified": "8/10",
+            "reasoning": "Completeness: 100%, Accuracy: 80%, Relevance: 0%"
+          }
+        }
+      ],
+      "scores": [
+        84.33,
+        92.0,
+        77.67,
+        64.33,
+        90.44,
+        81.67,
+        84.71,
+        70.0
+      ],
+      "average_score": 80.64375
+    },
+    {
+      "pdf_name": "576992d7-0998-4a02-b9f1-48255ec53893.pdf",
+      "questions": [
+        {
+          "question": "What are the names of the people mentioned in this document?",
+          "answer": "The names of the people mentioned in the document are Priya Sharma and Rohan Gupta.",
+          "evaluation": {
+            "overall_score": 84.33,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 15,
+            "facts_verified": "3/3",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main event or incident described?",
+          "answer": "The main event described is that Priya Sharma observed her neighbor, Rohan Gupta, illegally entering her property by climbing over the low fence and taking a set of gardening shears from her unlocked tool shed. He used the shears to cut approximately 12 prize-winning roses from her rose bush before being confronted by Priya, at which point he dropped the shears and the cut roses and returned to his property.",
+          "evaluation": {
+            "overall_score": 92.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 60.0
+            },
+            "word_count": 70,
+            "facts_verified": "6/6",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any specific dates mentioned? What are they?",
+          "answer": "Yes, the specific date mentioned is October 28, 2025, which is the date of the incident.",
+          "evaluation": {
+            "overall_score": 65.17,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 75.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 16,
+            "facts_verified": "3/4",
+            "reasoning": "Completeness: 70%, Accuracy: 75%, Relevance: 33%"
+          }
+        },
+        {
+          "question": "Are there any monetary amounts mentioned? What are they?",
+          "answer": "Yes, there are monetary amounts mentioned. The value of the approximately 12 prize-winning roses is around ₹3,000. Additionally, there is mention of one set of gardening shears that is now damaged, but no specific monetary amount for the shears is provided.",
+          "evaluation": {
+            "overall_score": 73.33,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 60.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 41,
+            "facts_verified": "3/5",
+            "reasoning": "Completeness: 100%, Accuracy: 60%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main purpose of this document?",
+          "answer": "The main purpose of this document is to report an incident involving Priya Sharma and her neighbor Rohan Gupta, detailing the unauthorized taking and destruction of property, specifically a set of gardening shears and prize-winning roses, that occurred on October 28, 2025. It serves to formally document the events, damages incurred, and the circumstances surrounding the confrontation.",
+          "evaluation": {
+            "overall_score": 96.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 80.0
+            },
+            "word_count": 57,
+            "facts_verified": "7/7",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 80%"
+          }
+        },
+        {
+          "question": "Describe the key facts presented in this document.",
+          "answer": "The key facts presented in the document are as follows:\n\n- **Incident Location**: 45A Oakwood Drive\n- **Date of Incident**: October 28, 2025\n- **Reported by**: Priya Sharma, the resident of 45A Oakwood Drive.\n- **Involved Party**: Rohan Gupta, the neighbor from 47 Oakwood Drive.\n- **Summary of Events**: At approximately 7:30 PM, Priya Sharma heard a noise in her back garden and observed Rohan Gupta on her property after he climbed over the low fence. She witnessed him taking a set of gardening shears from her unlocked tool shed and using them to cut several prize-winning roses from her rose bush. Upon confronting him verbally from her window, he dropped the shears and the cut roses, quickly returning to his property.\n- **Damages**: \n  - A damaged set of gardening shears (with a cracked handle).\n  - Approximately 12 prize-winning roses, valued at around ₹3,000, were destroyed.\n- **Evidence**: Priya Sharma has digital photographs of the damaged shears and the cut rose bushes, taken at 7:45 PM.",
+          "evaluation": {
+            "overall_score": 84.31,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 84.61538461538461,
+              "relevance": 60.0
+            },
+            "word_count": 166,
+            "facts_verified": "22/26",
+            "reasoning": "Completeness: 100%, Accuracy: 85%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any locations or addresses mentioned?",
+          "answer": "Yes, the following locations or addresses are mentioned in the document: \n1. 45A Oakwood Drive (the residence of Priya Sharma, the reporter).\n2. 47 Oakwood Drive (the residence of Rohan Gupta, the neighbor).",
+          "evaluation": {
+            "overall_score": 88.75,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 87.5,
+              "relevance": 75.0
+            },
+            "word_count": 33,
+            "facts_verified": "7/8",
+            "reasoning": "Completeness: 100%, Accuracy: 88%, Relevance: 75%"
+          }
+        },
+        {
+          "question": "What actions or events are described in detail?",
+          "answer": "The document describes the following actions and events in detail:\n\n1. **Noise in the Garden**: Priya Sharma heard a noise in her back garden on the evening of October 28, 2025, at approximately 7:30 PM.\n   \n2. **Observation of Rohan Gupta**: Priya looked outside and observed her neighbor, Rohan Gupta, on her property after he climbed over the low fence separating their gardens.\n\n3. **Theft of Gardening Shears**: Priya witnessed Rohan Gupta taking a set of gardening shears from her unlocked tool shed.\n\n4. **Destruction of Roses**: Rohan Gupta used the shears to cut several prize-winning roses from Priya's rose bush.\n\n5. **Confrontation**: Priya confronted Rohan verbally from her window, prompting him to drop the shears and the cut roses before quickly climbing back over the fence onto his property.\n\n6. **Damages**: The report lists the damages as one set of gardening shears (now damaged with a cracked handle) and approximately 12 prize-winning roses, valued at around ₹3,000, that were destroyed.\n\n7. **Evidence**: Priya has digital photographs of the damaged shears and the cut rose bushes, taken at 7:45 PM.",
+          "evaluation": {
+            "overall_score": 81.66,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 79.3103448275862,
+              "relevance": 60.0
+            },
+            "word_count": 179,
+            "facts_verified": "23/29",
+            "reasoning": "Completeness: 100%, Accuracy: 79%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Summarize the document in 2-3 sentences.",
+          "answer": "The document reports an incident involving Priya Sharma and her neighbor Rohan Gupta that occurred on October 28, 2025, at 45A Oakwood Drive. Priya observed Rohan climbing over her fence and taking gardening shears from her shed to cut approximately 12 of her prize-winning roses, valued at around ₹3,000. The gardening shears were damaged during the incident, and Priya has photographic evidence of the damage taken at 7:45 PM.",
+          "evaluation": {
+            "overall_score": 86.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 69,
+            "facts_verified": "13/13",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 33%"
+          }
+        }
+      ],
+      "scores": [
+        84.33,
+        92.0,
+        65.17,
+        73.33,
+        96.0,
+        84.31,
+        88.75,
+        81.66,
+        86.67
+      ],
+      "average_score": 83.58
+    },
+    {
+      "pdf_name": "e01a9c6c-d81f-4680-9b43-6a83f9c6934f.pdf",
+      "questions": [
+        {
+          "question": "What are the names of the people mentioned in this document?",
+          "answer": "The names of the people mentioned in the document are Arjun Desai and Meera Joshi.",
+          "evaluation": {
+            "overall_score": 84.33,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 15,
+            "facts_verified": "3/3",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main event or incident described?",
+          "answer": "The main event described is a fire that occurred on the afternoon of September 3, 2025, when a section of Arjun Desai's wooden fence caught fire after embers from burning dry leaves, set by his neighbor Meera Joshi, were blown over by a strong gust of wind.",
+          "evaluation": {
+            "overall_score": 92.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 60.0
+            },
+            "word_count": 47,
+            "facts_verified": "6/6",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any specific dates mentioned? What are they?",
+          "answer": "The specific date mentioned in the document is September 3, 2025, which is the date of the incident reported by Arjun Desai.",
+          "evaluation": {
+            "overall_score": 77.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 22,
+            "facts_verified": "5/5",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 33%"
+          }
+        },
+        {
+          "question": "Are there any monetary amounts mentioned? What are they?",
+          "answer": "Yes, there are monetary amounts mentioned in the document. The repair for the burnt section of the wooden fence is estimated at ₹12,000.",
+          "evaluation": {
+            "overall_score": 67.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 66.66666666666666,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 23,
+            "facts_verified": "2/3",
+            "reasoning": "Completeness: 70%, Accuracy: 67%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main purpose of this document?",
+          "answer": null,
+          "evaluation": {
+            "error": "'facts_verified'"
+          }
+        },
+        {
+          "question": "Describe the key facts presented in this document.",
+          "answer": "The key facts presented in the document are as follows:\n\n1. **Incident Details**: The incident occurred on September 3, 2025, at 22B Maple Court, reported by Arjun Desai.\n\n2. **Parties Involved**: The main parties involved are Arjun Desai, the resident at 22B Maple Court, and Meera Joshi, a neighbor at 24 Maple Court.\n\n3. **Summary of Events**: \n   - Around 3:00 PM, Arjun Desai noticed smoke emanating from his backyard and discovered that a section of his wooden fence was on fire.\n   - Ms. Meera Joshi was seen attempting to extinguish the fire with water after admitting to burning dry leaves near the property boundary. A gust of wind blew embers into Mr. Desai's yard, igniting the fence.\n\n4. **Damages**: \n   - There was a burnt section of the wooden fence (approximately 2.5 meters) with repair costs estimated at ₹12,000.\n   - Additional damages included scorch marks on outdoor furniture and minor smoke damage to the exterior wall.\n\n5. **Evidence**: \n   - The evidence includes photos of the burnt fence taken at 3:15 PM, a video recording from home CCTV showing the spread of embers, and a statement from a neighbor who witnessed the leaf burning.",
+          "evaluation": {
+            "overall_score": 86.83,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 89.65517241379311,
+              "relevance": 60.0
+            },
+            "word_count": 192,
+            "facts_verified": "26/29",
+            "reasoning": "Completeness: 100%, Accuracy: 90%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any locations or addresses mentioned?",
+          "answer": "Yes, the locations mentioned are 22B Maple Court, which is the residence of Arjun Desai, and 24 Maple Court, which is the residence of his neighbor Meera Joshi.",
+          "evaluation": {
+            "overall_score": 72.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 83.33333333333334,
+              "relevance": 50.0
+            },
+            "word_count": 28,
+            "facts_verified": "5/6",
+            "reasoning": "Completeness: 70%, Accuracy: 83%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What actions or events are described in detail?",
+          "answer": "The actions and events described in detail include:\n\n1. Mr. Arjun Desai noticing smoke coming from his backyard around 3:00 PM on September 3, 2025.\n2. Upon inspection, he discovered that a section of his wooden fence had caught fire.\n3. Ms. Meera Joshi, his neighbor, was observed attempting to extinguish the flames using a bucket of water.\n4. Ms. Joshi admitted to burning dry leaves near the property boundary, which, combined with a strong gust of wind, caused embers to blow into Mr. Desai’s yard, igniting the fence.\n5. The incident resulted in damages including a burnt section of the wooden fence, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall. \n\nAdditionally, evidence includes photos of the burnt fence taken at 3:15 PM and a video recording from home CCTV showing the spread of embers, along with a statement from another neighbor who witnessed the leaf burning.",
+          "evaluation": {
+            "overall_score": 93.37,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 94.73684210526315,
+              "relevance": 80.0
+            },
+            "word_count": 152,
+            "facts_verified": "18/19",
+            "reasoning": "Completeness: 100%, Accuracy: 95%, Relevance: 80%"
+          }
+        },
+        {
+          "question": "Summarize the document in 2-3 sentences.",
+          "answer": "On September 3, 2025, at approximately 3:00 PM, Arjun Desai discovered smoke in his backyard and found a section of his wooden fence on fire, which was ignited by embers from dry leaves that his neighbor, Meera Joshi, was burning. Ms. Joshi attempted to extinguish the flames but was unable to prevent damage, resulting in a burnt fence, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall. Evidence includes photos of the burnt fence and a video recording showing the spread of embers.",
+          "evaluation": {
+            "overall_score": 75.0,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 90.0,
+              "relevance": 0.0
+            },
+            "word_count": 87,
+            "facts_verified": "9/10",
+            "reasoning": "Completeness: 100%, Accuracy: 90%, Relevance: 0%"
+          }
+        }
+      ],
+      "scores": [
+        84.33,
+        92.0,
+        77.67,
+        67.67,
+        86.83,
+        72.67,
+        93.37,
+        75.0
+      ],
+      "average_score": 81.1925
+    },
+    {
+      "pdf_name": "f625af84-959b-4d96-9c9e-f37efeccadb9.pdf",
+      "questions": [
+        {
+          "question": "What are the names of the people mentioned in this document?",
+          "answer": "The names of the people mentioned in this document are Priya Sharma and Rohan Gupta.",
+          "evaluation": {
+            "overall_score": 87.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 83.33333333333334
+            },
+            "word_count": 15,
+            "facts_verified": "3/3",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 83%"
+          }
+        },
+        {
+          "question": "What is the main event or incident described?",
+          "answer": "The main event described is that Priya Sharma observed her neighbor, Rohan Gupta, unlawfully entering her property by climbing over the fence, taking a set of gardening shears from her unlocked tool shed, and using them to cut approximately 12 prize-winning roses from her rose bush. After being confronted verbally, Gupta dropped the shears and the cut roses before leaving the property.",
+          "evaluation": {
+            "overall_score": 83.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 83.33333333333334,
+              "relevance": 60.0
+            },
+            "word_count": 62,
+            "facts_verified": "5/6",
+            "reasoning": "Completeness: 100%, Accuracy: 83%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any specific dates mentioned? What are they?",
+          "answer": "Yes, the specific date mentioned is October 28, 2025, which is the date of the incident.",
+          "evaluation": {
+            "overall_score": 65.17,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 75.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 16,
+            "facts_verified": "3/4",
+            "reasoning": "Completeness: 70%, Accuracy: 75%, Relevance: 33%"
+          }
+        },
+        {
+          "question": "Are there any monetary amounts mentioned? What are they?",
+          "answer": "Yes, there are monetary amounts mentioned. The value of the approximately 12 prize-winning roses that were destroyed is around ₹3,000. Additionally, there is mention of one set of gardening shears that is now damaged, but no specific monetary value for the shears is provided in the document.",
+          "evaluation": {
+            "overall_score": 73.33,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 60.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 47,
+            "facts_verified": "3/5",
+            "reasoning": "Completeness: 100%, Accuracy: 60%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main purpose of this document?",
+          "answer": "The main purpose of this document is to provide a formal account of an incident involving Priya Sharma and her neighbor Rohan Gupta, detailing the events of October 28, 2025, where Mr. Gupta unlawfully took gardening shears from Sharma's tool shed and cut her prize-winning roses. It includes a summary of the events, identifies the parties involved, lists the damages incurred, and mentions the existence of evidence in the form of digital photographs.",
+          "evaluation": {
+            "overall_score": 96.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 80.0
+            },
+            "word_count": 73,
+            "facts_verified": "10/10",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 80%"
+          }
+        },
+        {
+          "question": "Describe the key facts presented in this document.",
+          "answer": "The key facts presented in the document are as follows:\n\n1. **Incident Location and Date**: The incident occurred at 45A Oakwood Drive on October 28, 2025.\n\n2. **Reporter**: The incident was reported by Priya Sharma, a resident of the property.\n\n3. **Involved Parties**: The parties involved in the incident are Priya Sharma (the resident) and Rohan Gupta (the neighbor from 47 Oakwood Drive).\n\n4. **Summary of Events**: \n   - At approximately 7:30 PM, Priya Sharma heard a noise in her back garden and observed Rohan Gupta on her property.\n   - Rohan Gupta had climbed over the low fence separating their gardens and took a set of gardening shears from her unlocked tool shed.\n   - He used the shears to cut several prize-winning roses from her rose bush.\n   - Priya confronted Rohan verbally from her window, prompting him to drop the shears and the cut roses before quickly returning to his property.\n\n5. **Damages**: \n   - One set of gardening shears was damaged, with a cracked handle.\n   - Approximately 12 prize-winning roses were destroyed, valued at around ₹3,000.\n\n6. **Evidence**: Priya Sharma has digital photographs of the damaged shears and the cut rose bushes, taken at 7:45 PM.",
+          "evaluation": {
+            "overall_score": 84.42,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 84.84848484848484,
+              "relevance": 60.0
+            },
+            "word_count": 195,
+            "facts_verified": "28/33",
+            "reasoning": "Completeness: 100%, Accuracy: 85%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any locations or addresses mentioned?",
+          "answer": "Yes, the locations mentioned are 45A Oakwood Drive, which is the residence of Priya Sharma, and 47 Oakwood Drive, which is the residence of Rohan Gupta, the neighbor involved in the incident.",
+          "evaluation": {
+            "overall_score": 81.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 83.33333333333334,
+              "relevance": 50.0
+            },
+            "word_count": 32,
+            "facts_verified": "5/6",
+            "reasoning": "Completeness: 100%, Accuracy: 83%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What actions or events are described in detail?",
+          "answer": "The document describes the following actions and events in detail:\n\n1. Priya Sharma heard a noise in her back garden on the evening of October 28, 2025, at approximately 7:30 PM.\n2. Upon looking outside, she observed her neighbor, Rohan Gupta, on her property after he had climbed over the low fence separating their gardens.\n3. Rohan Gupta took a set of gardening shears from Priya Sharma's unlocked tool shed.\n4. He used the shears to cut several prize-winning roses from her rose bush.\n5. Priya Sharma confronted him verbally from her window, leading him to drop the shears and cut roses.\n6. Rohan Gupta then quickly climbed back over the fence onto his own property.\n\nAdditionally, it is noted that there were damages, including a damaged set of gardening shears with a cracked handle and approximately 12 prize-winning roses valued at around ₹3,000 that were destroyed. Priya Sharma also took digital photographs of the damaged shears and the cut rose bushes at 7:45 PM.",
+          "evaluation": {
+            "overall_score": 84.5,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 85.0,
+              "relevance": 60.0
+            },
+            "word_count": 165,
+            "facts_verified": "17/20",
+            "reasoning": "Completeness: 100%, Accuracy: 85%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Summarize the document in 2-3 sentences.",
+          "answer": "The document provides an incident report detailing an event that occurred on October 28, 2025, at 45A Oakwood Drive, where Priya Sharma witnessed her neighbor, Rohan Gupta, illegally enter her property, take a set of gardening shears from her tool shed, and cut approximately 12 prize-winning roses valued at around ₹3,000. The shears were left damaged with a cracked handle. Priya Sharma has digital photographs of the damaged items taken shortly after the incident.",
+          "evaluation": {
+            "overall_score": 86.67,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 74,
+            "facts_verified": "10/10",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 33%"
+          }
+        }
+      ],
+      "scores": [
+        87.67,
+        83.67,
+        65.17,
+        73.33,
+        96.0,
+        84.42,
+        81.67,
+        84.5,
+        86.67
+      ],
+      "average_score": 82.56666666666666
+    },
+    {
+      "pdf_name": "6b76be80-a53c-42ea-a5dd-2fe129213aa4.pdf",
+      "questions": [
+        {
+          "question": "What are the names of the people mentioned in this document?",
+          "answer": "The names of the people mentioned in the document are Arjun Desai and Meera Joshi.",
+          "evaluation": {
+            "overall_score": 84.33,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 66.66666666666666
+            },
+            "word_count": 15,
+            "facts_verified": "3/3",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 67%"
+          }
+        },
+        {
+          "question": "What is the main event or incident described?",
+          "answer": "The main event described is a fire that occurred on September 3, 2025, when Arjun Desai's wooden fence caught fire due to embers blown from dry leaves that Meera Joshi was burning in her yard.",
+          "evaluation": {
+            "overall_score": 92.0,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 100.0,
+              "relevance": 60.0
+            },
+            "word_count": 35,
+            "facts_verified": "6/6",
+            "reasoning": "Completeness: 100%, Accuracy: 100%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any specific dates mentioned? What are they?",
+          "answer": "The specific date mentioned in the document is September 3, 2025, which is the date of the incident reported by Arjun Desai.",
+          "evaluation": {
+            "overall_score": 77.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 100.0,
+              "relevance": 33.33333333333333
+            },
+            "word_count": 22,
+            "facts_verified": "5/5",
+            "reasoning": "Completeness: 70%, Accuracy: 100%, Relevance: 33%"
+          }
+        },
+        {
+          "question": "Are there any monetary amounts mentioned? What are they?",
+          "answer": "Yes, there is a monetary amount mentioned. The repair cost for the burnt section of the wooden fence is estimated at ₹12,000.",
+          "evaluation": {
+            "overall_score": 64.33,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 66.66666666666666,
+              "relevance": 50.0
+            },
+            "word_count": 22,
+            "facts_verified": "2/3",
+            "reasoning": "Completeness: 70%, Accuracy: 67%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What is the main purpose of this document?",
+          "answer": null,
+          "evaluation": {
+            "error": "'facts_verified'"
+          }
+        },
+        {
+          "question": "Describe the key facts presented in this document.",
+          "answer": "The key facts presented in the document are as follows:\n\n- The incident occurred on September 3, 2025, at 22B Maple Court, reported by Arjun Desai.\n- Mr. Desai noticed smoke coming from his backyard around 3:00 PM and discovered that a section of his wooden fence had caught fire.\n- Ms. Meera Joshi, a neighbor at 24 Maple Court, was seen trying to extinguish the flames with a bucket of water.\n- Ms. Joshi admitted to burning dry leaves near the property boundary, and a strong gust of wind caused embers to spread to Mr. Desai's yard, igniting the fence.\n- Damages included a burnt section of the wooden fence (approximately 2.5 meters) with repair costs estimated at ₹12,000, scorch marks on outdoor furniture, and minor smoke damage to the exterior wall.\n- Evidence includes photos of the burnt fence taken at 3:15 PM and a video recording from home CCTV showing the spread of embers, as well as a statement from another neighbor who witnessed the leaf burning.",
+          "evaluation": {
+            "overall_score": 89.62,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 95.23809523809523,
+              "relevance": 60.0
+            },
+            "word_count": 170,
+            "facts_verified": "20/21",
+            "reasoning": "Completeness: 100%, Accuracy: 95%, Relevance: 60%"
+          }
+        },
+        {
+          "question": "Are there any locations or addresses mentioned?",
+          "answer": "Yes, the locations mentioned are 22B Maple Court, which is the residence of Arjun Desai, and 24 Maple Court, which is the residence of Meera Joshi.",
+          "evaluation": {
+            "overall_score": 72.67,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 70,
+              "accuracy": 83.33333333333334,
+              "relevance": 50.0
+            },
+            "word_count": 26,
+            "facts_verified": "5/6",
+            "reasoning": "Completeness: 70%, Accuracy: 83%, Relevance: 50%"
+          }
+        },
+        {
+          "question": "What actions or events are described in detail?",
+          "answer": "The actions and events described in detail include:\n\n1. Mr. Arjun Desai noticing smoke coming from his backyard around 3:00 PM on September 3, 2025.\n2. Upon inspection, he discovered that a section of his wooden fence had caught fire.\n3. He observed his neighbor, Ms. Meera Joshi, attempting to extinguish the flames with a bucket of water.\n4. Ms. Joshi admitted to burning dry leaves near the property boundary, which, due to a strong gust of wind, caused embers to blow over to Mr. Desai's yard, igniting the fence.\n\nAdditionally, there is evidence in the form of photos of the burnt fence taken at 3:15 PM and a statement from a neighbor who witnessed the leaf burning.",
+          "evaluation": {
+            "overall_score": 93.37,
+            "status": "EXCELLENT",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 94.73684210526315,
+              "relevance": 80.0
+            },
+            "word_count": 118,
+            "facts_verified": "18/19",
+            "reasoning": "Completeness: 100%, Accuracy: 95%, Relevance: 80%"
+          }
+        },
+        {
+          "question": "Summarize the document in 2-3 sentences.",
+          "answer": "On September 3, 2025, Arjun Desai reported a fire incident at his residence, 22B Maple Court, after noticing smoke from his backyard, where a section of his wooden fence had caught fire due to embers blown from dry leaves that his neighbor, Meera Joshi, was burning. Ms. Joshi attempted to extinguish the flames, and the incident resulted in scorch marks on outdoor furniture and minor smoke damage to the exterior wall, with repair costs for the burnt fence estimated at ₹12,000. Evidence includes photos of the burnt fence and a video recording showing the spread of embers.",
+          "evaluation": {
+            "overall_score": 75.45,
+            "status": "GOOD",
+            "scores": {
+              "completeness": 100,
+              "accuracy": 90.9090909090909,
+              "relevance": 0.0
+            },
+            "word_count": 97,
+            "facts_verified": "10/11",
+            "reasoning": "Completeness: 100%, Accuracy: 91%, Relevance: 0%"
+          }
+        }
+      ],
+      "scores": [
+        84.33,
+        92.0,
+        77.67,
+        64.33,
+        89.62,
+        72.67,
+        93.37,
+        75.45
+      ],
+      "average_score": 81.18
+    }
+  ]
+}
